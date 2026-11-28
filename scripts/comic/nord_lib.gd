@@ -126,8 +126,13 @@ func laden(datei:String,rect_lokal:Rect2,aus:Array):
 			var gx=(HS[j+1]-HS[j-1])/(2*MST);var gz=(HS[j+GNX]-HS[j-GNX])/(2*MST)
 			if sqrt(gx*gx+gz*gz)>0.2:continue
 		STADT[j]=1;MASKE[j]=1
+	# Doppelte Straßen aus den Kartendaten weglassen: eine Straße, die über weite Strecken auf/neben einer längeren
+	# liegt (Berg: zwei Landstraßen übereinander im selben Einschnitt -> Wände, Rampen, Splitter), wird nicht gebaut
+	var weg=_doppelte_finden(d.roads)
 	# Straßen übernehmen
-	for r in d.roads:
+	for ri0 in d.roads.size():
+		var r=d.roads[ri0]
+		if weg.has(ri0):continue
 		var P=PackedVector2Array()
 		for p in r.P:P.append(Vector2(p[0],p[1])-C)
 		if r.typ in ["runway","taxi"]:
@@ -144,7 +149,42 @@ func laden(datei:String,rect_lokal:Rect2,aus:Array):
 	_knoten_angleichen()
 	print("NORD Straßen ",ROADS.size()," Sonder ",SONDER.size())
 
-# ---------------- Straßennetz: Enden, Belag, Höhen an Knoten ----------------
+func _doppelte_finden(roads:Array)->Dictionary:
+	var gr={};var lang=[]
+	for ri in roads.size():
+		var P=roads[ri].P;var lg=0.0
+		for a in P.size()-1:
+			var A=Vector2(P[a][0],P[a][1]);var B=Vector2(P[a+1][0],P[a+1][1]);lg+=A.distance_to(B)
+			var k=Vector2i(int(floor(A.x/25.0)),int(floor(A.y/25.0)))
+			if not gr.has(k):gr[k]=[]
+			gr[k].append(Vector3i(ri,a,0))
+		lang.append(lg)
+	var weg={}
+	var aus=["autobahn","rampe","runway","taxi"]
+	for ri in roads.size():
+		var r=roads[ri]
+		if r.typ in aus:continue
+		var P=r.P;var n=0;var drauf=0;var mit={}
+		for a in P.size()-1:
+			var A=Vector2(P[a][0],P[a][1]);var B=Vector2(P[a+1][0],P[a+1][1]);var Lg=A.distance_to(B);var s2=0.0
+			while s2<Lg:
+				var p=A.lerp(B,s2/max(Lg,0.01));n+=1;s2+=5.0
+				var k0=Vector2i(int(floor(p.x/25.0)),int(floor(p.y/25.0)))
+				var treffer=-1
+				for dx in range(-1,2):
+					for dz in range(-1,2):
+						for sg in gr.get(k0+Vector2i(dx,dz),[]):
+							var o=sg.x
+							if o==ri or weg.has(o) or roads[o].typ in aus or lang[o]<lang[ri]:continue
+							var Q=roads[o].P;var C1=Vector2(Q[sg.y][0],Q[sg.y][1]);var D1=Vector2(Q[sg.y+1][0],Q[sg.y+1][1])
+							var tt=clamp((p-C1).dot(D1-C1)/max((D1-C1).length_squared(),0.0001),0.0,1.0)
+							if p.distance_to(C1.lerp(D1,tt))<(float(r.w)+float(roads[o].w))*0.8:treffer=o
+				if treffer>=0:drauf+=1;mit[treffer]=true
+		if n>0 and (float(drauf)/n>0.4 or drauf*5.0>200.0):
+			weg[ri]=true
+			print("NORD_DOPPELT weggelassen ",r.get("name",r.typ)," (",r.typ,", ",int(lang[ri])," m, ",int(drauf*5.0)," m deckungsgleich mit ",mit.keys().map(func(x):return roads[x].get("name",roads[x].typ)),")")
+	return weg
+# ---------------- Straßennetz: Enden, Belag, Höhen an Knoten ----------------# ---------------- Straßennetz: Enden, Belag, Höhen an Knoten ----------------
 func _rang(ri:int)->int:   # Vorfahrt beim Höhenangleich: kleinere Zahl = bestimmt die Höhe
 	var r=ROADS[ri]
 	if r.orig=="autobahn":return 0
