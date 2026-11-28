@@ -1,0 +1,77 @@
+Lauf 134 – 88df027cb79782dee0ecae26018073f47af5e5f9
+LEISTUNG Viertel_Innenstadt Straße: Zeichenaufrufe 1002.0 Dreiecke 1671240.0 Objekte 1002.0
+LEISTUNG_VERKEHR Viertel_Innenstadt Stufe Hoch: Zeichenaufrufe 1043.0 Dreiecke 1673844.0 Autos 14 geparkt 5 Passanten 56
+LEISTUNG_VERKEHR Viertel_Innenstadt Stufe Ultra: Zeichenaufrufe 998.0 Dreiecke 1675528.0 Autos 15 geparkt 5 Passanten 62
+LEISTUNG Viertel_Innenstadt Luft: Zeichenaufrufe 1223.0 Dreiecke 1524189.0 Objekte 1223.0
+LEISTUNG Viertel_Altstadt Straße: Zeichenaufrufe 1294.0 Dreiecke 1745391.0 Objekte 1294.0
+LEISTUNG_VERKEHR Viertel_Altstadt Stufe Hoch: Zeichenaufrufe 1302.0 Dreiecke 1752431.0 Autos 15 geparkt 1 Passanten 70
+LEISTUNG_VERKEHR Viertel_Altstadt Stufe Ultra: Zeichenaufrufe 1339.0 Dreiecke 1765117.0 Autos 17 geparkt 1 Passanten 76
+LEISTUNG Viertel_Altstadt Luft: Zeichenaufrufe 1190.0 Dreiecke 1026659.0 Objekte 1190.0
+LEISTUNG Viertel_Nordstadt Straße: Zeichenaufrufe 789.0 Dreiecke 1570902.0 Objekte 789.0
+LEISTUNG_VERKEHR Viertel_Nordstadt Stufe Hoch: Zeichenaufrufe 817.0 Dreiecke 1601976.0 Autos 8 geparkt 1 Passanten 76
+LEISTUNG_VERKEHR Viertel_Nordstadt Stufe Ultra: Zeichenaufrufe 817.0 Dreiecke 1601976.0 Autos 11 geparkt 1 Passanten 82
+LEISTUNG Viertel_Nordstadt Luft: Zeichenaufrufe 853.0 Dreiecke 1543603.0 Objekte 853.0
+LEISTUNG Viertel_Oststadt Straße: Zeichenaufrufe 1081.0 Dreiecke 1869405.0 Objekte 1081.0
+LEISTUNG_VERKEHR Viertel_Oststadt Stufe Hoch: Zeichenaufrufe 1070.0 Dreiecke 1868453.0 Autos 15 geparkt 2 Passanten 82
+LEISTUNG_VERKEHR Viertel_Oststadt Stufe Ultra: Zeichenaufrufe 1115.0 Dreiecke 1906161.0 Autos 14 geparkt 2 Passanten 88
+LEISTUNG Viertel_Oststadt Luft: Zeichenaufrufe 1086.0 Dreiecke 1242429.0 Objekte 1086.0
+LEISTUNG Viertel_Suedstadt Straße: Zeichenaufrufe 725.0 Dreiecke 1106028.0 Objekte 725.0
+LEISTUNG_VERKEHR Viertel_Suedstadt Stufe Hoch: Zeichenaufrufe 724.0 Dreiecke 1097536.0 Autos 7 geparkt 2 Passanten 88
+LEISTUNG_VERKEHR Viertel_Suedstadt Stufe Ultra: Zeichenaufrufe 684.0 Dreiecke 1082536.0 Autos 7 geparkt 2 Passanten 90
+LEISTUNG Viertel_Suedstadt Luft: Zeichenaufrufe 839.0 Dreiecke 1156275.0 Objekte 839.0
+LEISTUNG Viertel_Ghetto Straße: Zeichenaufrufe 830.0 Dreiecke 863769.0 Objekte 830.0
+LEISTUNG_VERKEHR Viertel_Ghetto Stufe Hoch: Zeichenaufrufe 717.0 Dreiecke 774633.0 Autos 14 geparkt 5 Passanten 90
+LEISTUNG_VERKEHR Viertel_Ghetto Stufe Ultra: Zeichenaufrufe 778.0 Dreiecke 811209.0 Autos 18 geparkt 5 Passanten 90
+LEISTUNG Viertel_Ghetto Luft: Zeichenaufrufe 822.0 Dreiecke 968963.0 Objekte 822.0
+LEISTUNG Viertel_Strand Straße: Zeichenaufrufe 715.0 Dreiecke 1333353.0 Objekte 715.0
+LEISTUNG_VERKEHR Viertel_Strand Stufe Hoch: Zeichenaufrufe 738.0 Dreiecke 1366535.0 Autos 8 geparkt 2 Passanten 90
+LEISTUNG_VERKEHR Viertel_Strand Stufe Ultra: Zeichenaufrufe 709.0 Dreiecke 1342479.0 Autos 9 geparkt 2 Passanten 90
+LEISTUNG Viertel_Strand Luft: Zeichenaufrufe 717.0 Dreiecke 800112.0 Objekte 717.0
+LEISTUNG Viertel_Industrie Straße: Zeichenaufrufe 718.0 Dreiecke 715932.0 Objekte 718.0
+LEISTUNG_VERKEHR Viertel_Industrie Stufe Hoch: Zeichenaufrufe 692.0 Dreiecke 692272.0 Autos 6 geparkt 1 Passanten 90
+LEISTUNG_VERKEHR Viertel_Industrie Stufe Ultra: Zeichenaufrufe 692.0 Dreiecke 692272.0 Autos 6 geparkt 1 Passanten 90
+LEISTUNG Viertel_Industrie Luft: Zeichenaufrufe 502.0 Dreiecke 492095.0 Objekte 502.0
+LEISTUNG Viertel_Hafen Straße: Zeichenaufrufe 314.0 Dreiecke 331311.0 Objekte 314.0
+LEISTUNG_VERKEHR Viertel_Hafen Stufe Hoch: Zeichenaufrufe 314.0 Dreiecke 331311.0 Autos 1 geparkt 1 Passanten 90
+LEISTUNG_VERKEHR Viertel_Hafen Stufe Ultra: Zeichenaufrufe 316.0 Dreiecke 338303.0 Autos 0 geparkt 1 Passanten 90
+LEISTUNG Viertel_Hafen Luft: Zeichenaufrufe 255.0 Dreiecke 293875.0 Objekte 255.0
+LEISTUNG Viertel_Wohnviertel_West Straße: Zeichenaufrufe 1080.0 Dreiecke 1913818.0 Objekte 1080.0
+LEISTUNG_VERKEHR Viertel_Wohnviertel_West Stufe Hoch: Zeichenaufrufe 1051.0 Dreiecke 1897806.0 Autos 10 geparkt 9 Passanten 90
+LEISTUNG_VERKEHR Viertel_Wohnviertel_West Stufe Ultra: Zeichenaufrufe 1052.0 Dreiecke 1898810.0 Autos 11 geparkt 9 Passanten 90
+LEISTUNG Viertel_Wohnviertel_West Luft: Zeichenaufrufe 1244.0 Dreiecke 1409129.0 Objekte 1244.0
+LEISTUNG Viertel_Sonnenhuegel Straße: Zeichenaufrufe 1042.0 Dreiecke 1311714.0 Objekte 1042.0
+LEISTUNG_VERKEHR Viertel_Sonnenhuegel Stufe Hoch: Zeichenaufrufe 1042.0 Dreiecke 1311714.0 Autos 12 geparkt 2 Passanten 90
+LEISTUNG_VERKEHR Viertel_Sonnenhuegel Stufe Ultra: Zeichenaufrufe 1077.0 Dreiecke 1323710.0 Autos 17 geparkt 2 Passanten 90
+LEISTUNG Viertel_Sonnenhuegel Luft: Zeichenaufrufe 911.0 Dreiecke 1422211.0 Objekte 911.0
+LEISTUNG Viertel_Ostvorort Straße: Zeichenaufrufe 695.0 Dreiecke 796757.0 Objekte 695.0
+LEISTUNG_VERKEHR Viertel_Ostvorort Stufe Hoch: Zeichenaufrufe 727.0 Dreiecke 820345.0 Autos 2 geparkt 1 Passanten 90
+LEISTUNG_VERKEHR Viertel_Ostvorort Stufe Ultra: Zeichenaufrufe 781.0 Dreiecke 850157.0 Autos 5 geparkt 1 Passanten 90
+LEISTUNG Viertel_Ostvorort Luft: Zeichenaufrufe 410.0 Dreiecke 438224.0 Objekte 410.0
+LEISTUNG Viertel_Wueste_Staubwinkel Straße: Zeichenaufrufe 447.0 Dreiecke 542498.0 Objekte 447.0
+LEISTUNG_VERKEHR Viertel_Wueste_Staubwinkel Stufe Hoch: Zeichenaufrufe 501.0 Dreiecke 601372.0 Autos 7 geparkt 7 Passanten 90
+LEISTUNG_VERKEHR Viertel_Wueste_Staubwinkel Stufe Ultra: Zeichenaufrufe 463.0 Dreiecke 579168.0 Autos 4 geparkt 7 Passanten 90
+LEISTUNG Viertel_Wueste_Staubwinkel Luft: Zeichenaufrufe 644.0 Dreiecke 576756.0 Objekte 644.0
+LEISTUNG Viertel_JVA Straße: Zeichenaufrufe 249.0 Dreiecke 152722.0 Objekte 250.0
+LEISTUNG_VERKEHR Viertel_JVA Stufe Hoch: Zeichenaufrufe 314.0 Dreiecke 214384.0 Autos 1 geparkt 2 Passanten 90
+LEISTUNG_VERKEHR Viertel_JVA Stufe Ultra: Zeichenaufrufe 312.0 Dreiecke 253662.0 Autos 1 geparkt 2 Passanten 90
+LEISTUNG Viertel_JVA Luft: Zeichenaufrufe 315.0 Dreiecke 458413.0 Objekte 328.0
+LEISTUNG Viertel_Nord_Kueste Straße: Zeichenaufrufe 267.0 Dreiecke 502930.0 Objekte 270.0
+LEISTUNG_VERKEHR Viertel_Nord_Kueste Stufe Hoch: Zeichenaufrufe 267.0 Dreiecke 502930.0 Autos 6 geparkt 0 Passanten 90
+LEISTUNG_VERKEHR Viertel_Nord_Kueste Stufe Ultra: Zeichenaufrufe 267.0 Dreiecke 502930.0 Autos 8 geparkt 0 Passanten 90
+LEISTUNG Viertel_Nord_Kueste Luft: Zeichenaufrufe 321.0 Dreiecke 428319.0 Objekte 330.0
+LEISTUNG Viertel_Nord_Villen Straße: Zeichenaufrufe 588.0 Dreiecke 937475.0 Objekte 588.0
+LEISTUNG_VERKEHR Viertel_Nord_Villen Stufe Hoch: Zeichenaufrufe 702.0 Dreiecke 997697.0 Autos 12 geparkt 17 Passanten 90
+LEISTUNG_VERKEHR Viertel_Nord_Villen Stufe Ultra: Zeichenaufrufe 831.0 Dreiecke 1072121.0 Autos 14 geparkt 17 Passanten 90
+LEISTUNG Viertel_Nord_Villen Luft: Zeichenaufrufe 907.0 Dreiecke 1028654.0 Objekte 907.0
+LEISTUNG Viertel_Nord_Feuerwache Straße: Zeichenaufrufe 405.0 Dreiecke 552155.0 Objekte 410.0
+LEISTUNG_VERKEHR Viertel_Nord_Feuerwache Stufe Hoch: Zeichenaufrufe 441.0 Dreiecke 582647.0 Autos 6 geparkt 9 Passanten 90
+LEISTUNG_VERKEHR Viertel_Nord_Feuerwache Stufe Ultra: Zeichenaufrufe 436.0 Dreiecke 591063.0 Autos 11 geparkt 9 Passanten 90
+LEISTUNG Viertel_Nord_Feuerwache Luft: Zeichenaufrufe 553.0 Dreiecke 863009.0 Objekte 553.0
+LEISTUNG Viertel_Nordbucht Straße: Zeichenaufrufe 196.0 Dreiecke 766083.0 Objekte 196.0
+LEISTUNG_VERKEHR Viertel_Nordbucht Stufe Hoch: Zeichenaufrufe 196.0 Dreiecke 766083.0 Autos 0 geparkt 0 Passanten 90
+LEISTUNG_VERKEHR Viertel_Nordbucht Stufe Ultra: Zeichenaufrufe 196.0 Dreiecke 766083.0 Autos 0 geparkt 0 Passanten 90
+LEISTUNG Viertel_Nordbucht Luft: Zeichenaufrufe 191.0 Dreiecke 692720.0 Objekte 191.0
+LEISTUNG Viertel_Berg Straße: Zeichenaufrufe 220.0 Dreiecke 550067.0 Objekte 220.0
+LEISTUNG_VERKEHR Viertel_Berg Stufe Hoch: Zeichenaufrufe 220.0 Dreiecke 550067.0 Autos 0 geparkt 0 Passanten 90
+LEISTUNG_VERKEHR Viertel_Berg Stufe Ultra: Zeichenaufrufe 220.0 Dreiecke 550067.0 Autos 0 geparkt 0 Passanten 90
+LEISTUNG Viertel_Berg Luft: Zeichenaufrufe 137.0 Dreiecke 422649.0 Objekte 137.0
