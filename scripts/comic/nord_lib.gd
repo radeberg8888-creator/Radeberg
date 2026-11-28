@@ -140,6 +140,7 @@ func laden(datei:String,rect_lokal:Rect2,aus:Array):
 	_raster_sperren()
 	_enden_verbinden()
 	_belag_bestimmen()
+	_ueberlappungen_melden()
 	_knoten_angleichen()
 	print("NORD Straßen ",ROADS.size()," Sonder ",SONDER.size())
 
@@ -302,6 +303,27 @@ func _belag_bestimmen():
 		if r.belag=="schotter":n_s+=1
 		elif r.belag=="sand":n_sand+=1
 	print("NORD Belag Schotter ",n_s," Sand ",n_sand)
+# Diagnose: Straßen, die über längere Strecken auf/neben einer anderen liegen (doppelte Linien in den Kartendaten)
+func _ueberlappungen_melden():
+	var paare={}
+	for ri in ROADS.size():
+		var r=ROADS[ri]
+		for i in r.P.size():
+			var k=Vector2i(int(floor(r.P[i].x/20.0)),int(floor(r.P[i].y/20.0)))
+			for s in SEG.get(k,[]):
+				if s.x<=ri:continue
+				var o=ROADS[s.x];var a:Vector2=o.P[s.y];var b:Vector2=o.P[s.y+1]
+				var tt=clamp((r.P[i]-a).dot(b-a)/max((b-a).length_squared(),0.0001),0.0,1.0)
+				if r.P[i].distance_to(a.lerp(b,tt))<float(r.w)+float(o.w):
+					var key=Vector2i(ri,s.x)
+					if not paare.has(key):paare[key]=[0,r.P[i]+C]
+					paare[key][0]+=1
+	var liste=[]
+	for k in paare:
+		if paare[k][0]>=8:liste.append([paare[k][0],k,paare[k][1]])
+	liste.sort_custom(func(x,y):return x[0]>y[0])
+	print("NORD_UEBERLAPP Paare ",liste.size())
+	for e in liste.slice(0,25):print("NORD_UEBERLAPP ",e[0]," Punkte ",ROADS[e[1].x].get("n","?"),"/",ROADS[e[1].x].get("orig","?")," & ",ROADS[e[1].y].get("n","?"),"/",ROADS[e[1].y].get("orig","?")," bei ",e[2].snapped(Vector2.ONE))
 func _knoten_angleichen():
 	# Wo eine Straße auf eine vorrangige trifft/sie kreuzt: genau deren Höhe übernehmen, 15 m sanft auslaufen
 	var n=0
@@ -313,7 +335,10 @@ func _knoten_angleichen():
 		var Y:PackedFloat32Array=r.Y;var fest=[]
 		for i in r.P.size():
 			var yf=_y_fremd(r.P[i],ri,0.5)
-			if yf<INF:fest.append([i,yf])
+			# nur echte Einmündungen/Kreuzungen auf gleicher Höhe angleichen: liegt die andere Straße mehr als 2 m
+			# höher/tiefer, ist es eine Über-/Unterführung – vorher wurde die Straße dort 30–50 m auf deren Höhe
+			# gezogen (Bergstraße ging senkrecht die Wand hoch)
+			if yf<INF and absf(yf-r.Y[i])<=2.0:fest.append([i,yf])
 		if fest.is_empty():continue
 		var Y2=Y.duplicate()
 		for i in r.P.size():
