@@ -19,7 +19,7 @@ func start(sp):
 	var nur=spiel._arg("--nur")
 	if nur=="figur":await _figur();get_tree().quit();return
 	if nur=="nord":await _nordstaedte();get_tree().quit();return
-	if nur=="schweben":await _schwebe_lauf();get_tree().quit();return
+	if nur=="schweben":await _schwebe_lauf();await _berg_analyse();get_tree().quit();return
 	if nur=="berg":await _berg_analyse();get_tree().quit();return
 	if nur=="stil":await _stilprobe();get_tree().quit();return
 	if nur=="stil2":await _stilprobe2();get_tree().quit();return
